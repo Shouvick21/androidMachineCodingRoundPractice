@@ -1,6 +1,6 @@
-package com.shouvick.native_initial_setup.feature.homeScreen.data.di
+package com.shouvick.native_initial_setup.feature.dragonBallApi_implementation.data.di
 
-import com.shouvick.native_initial_setup.feature.homeScreen.data.network.DragonBallApiService
+import com.shouvick.native_initial_setup.feature.dragonBallApi_implementation.data.network.DragonBallApiService
 import dagger.Module
 import dagger.Provides
 import dagger.hilt.InstallIn

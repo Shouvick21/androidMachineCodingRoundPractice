@@ -1,9 +1,8 @@
-package com.shouvick.native_initial_setup.feature.homeScreen.data.repoImpl
+package com.shouvick.native_initial_setup.feature.dragonBallApi_implementation.data.repoImpl
 
-import com.shouvick.native_initial_setup.feature.homeScreen.data.models.AllItem
-import com.shouvick.native_initial_setup.feature.homeScreen.data.models.Character
-import com.shouvick.native_initial_setup.feature.homeScreen.data.network.DragonBallApiService
-import com.shouvick.native_initial_setup.feature.homeScreen.domain.repo.DragonBallRepository
+import com.shouvick.native_initial_setup.feature.dragonBallApi_implementation.data.models.AllItem
+import com.shouvick.native_initial_setup.feature.dragonBallApi_implementation.data.network.DragonBallApiService
+import com.shouvick.native_initial_setup.feature.dragonBallApi_implementation.domain.repo.DragonBallRepository
 
 class DragonBallRepoImpl(
     private val dragonBallApiService: DragonBallApiService

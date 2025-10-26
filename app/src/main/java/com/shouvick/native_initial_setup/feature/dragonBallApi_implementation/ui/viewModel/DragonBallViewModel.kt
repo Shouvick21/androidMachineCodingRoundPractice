@@ -1,10 +1,10 @@
-package com.shouvick.native_initial_setup.feature.homeScreen.ui.viewModel
+package com.shouvick.native_initial_setup.feature.dragonBallApi_implementation.ui.viewModel
 
 import android.util.Log
 import androidx.lifecycle.ViewModel
 import androidx.lifecycle.viewModelScope
-import com.shouvick.native_initial_setup.feature.homeScreen.data.models.Character
-import com.shouvick.native_initial_setup.feature.homeScreen.domain.usecases.GetAllDragonBallDataUseCases
+import com.shouvick.native_initial_setup.feature.dragonBallApi_implementation.data.models.Character
+import com.shouvick.native_initial_setup.feature.dragonBallApi_implementation.domain.usecases.GetAllDragonBallDataUseCases
 import dagger.hilt.android.lifecycle.HiltViewModel
 import kotlinx.coroutines.flow.MutableStateFlow
 import kotlinx.coroutines.flow.asStateFlow

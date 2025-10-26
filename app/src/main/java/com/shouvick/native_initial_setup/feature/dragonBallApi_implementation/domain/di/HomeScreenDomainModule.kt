@@ -1,9 +1,9 @@
-package com.shouvick.native_initial_setup.feature.homeScreen.domain.di
+package com.shouvick.native_initial_setup.feature.dragonBallApi_implementation.domain.di
 
-import com.shouvick.native_initial_setup.feature.homeScreen.data.network.DragonBallApiService
-import com.shouvick.native_initial_setup.feature.homeScreen.data.repoImpl.DragonBallRepoImpl
-import com.shouvick.native_initial_setup.feature.homeScreen.domain.repo.DragonBallRepository
-import com.shouvick.native_initial_setup.feature.homeScreen.domain.usecases.GetAllDragonBallDataUseCases
+import com.shouvick.native_initial_setup.feature.dragonBallApi_implementation.data.network.DragonBallApiService
+import com.shouvick.native_initial_setup.feature.dragonBallApi_implementation.data.repoImpl.DragonBallRepoImpl
+import com.shouvick.native_initial_setup.feature.dragonBallApi_implementation.domain.repo.DragonBallRepository
+import com.shouvick.native_initial_setup.feature.dragonBallApi_implementation.domain.usecases.GetAllDragonBallDataUseCases
 import dagger.Module
 import dagger.Provides
 import dagger.hilt.InstallIn

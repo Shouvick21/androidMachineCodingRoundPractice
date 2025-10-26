@@ -1,4 +1,4 @@
-package com.shouvick.native_initial_setup.feature.homeScreen.data.models
+package com.shouvick.native_initial_setup.feature.dragonBallApi_implementation.data.models
 
 data class AllItem(
     val items : List<Character>
