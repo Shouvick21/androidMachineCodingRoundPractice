@@ -75,6 +75,7 @@ dependencies {
     implementation(libs.retrofit.core)
     implementation(libs.retrofit.gson)
     implementation(libs.okHttp)
+    implementation(libs.okHttp.logging.interceptor)
 
 
 }

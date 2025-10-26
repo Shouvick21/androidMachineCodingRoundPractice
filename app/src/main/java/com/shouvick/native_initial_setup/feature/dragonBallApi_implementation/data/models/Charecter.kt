@@ -1,5 +1,8 @@
 package com.shouvick.native_initial_setup.feature.homeScreen.data.models
 
+data class AllItem(
+    val items : List<Character>
+)
 data class Character(
     val id: Int,
     val name: String,

@@ -28,7 +28,9 @@ class DragonBallViewModel @Inject constructor(
     fun getAllDragonBallData() {
         viewModelScope.launch {
             try {
-                _allDragonBallCharacter.value =  dragonBallDataUseCases()
+                val data =  dragonBallDataUseCases().items
+                _allDragonBallCharacter.value = data
+                Log.d("TAG", "getAllDragonBallData: data ->$data")
             }catch (e : Exception){
                 Log.d("TAG", "getAllDragonBallData: exception ${e.message}")
             }
